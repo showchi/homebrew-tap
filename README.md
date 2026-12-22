@@ -17,6 +17,11 @@ brew tap showchi/tap
 
 ### Casks
 
+- **`cloudflare-quota`** — Native macOS menu bar app to monitor daily Cloudflare Workers / Pages Functions quota across multiple accounts.
+  ```bash
+  brew install --cask showchi/tap/cloudflare-quota
+  ```
+
 - **`ip-purity-bar`** — Native macOS menu bar app for `ip-purity-check`.
   ```bash
   brew install --cask showchi/tap/ip-purity-bar
