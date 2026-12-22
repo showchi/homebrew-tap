@@ -8,7 +8,7 @@ cask "cloudflare-quota" do
   homepage "https://github.com/showchi/cloudflare-quota"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Cloudflare Quota.app"
 
