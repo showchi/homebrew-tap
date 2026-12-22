@@ -7,7 +7,7 @@ cask "ip-purity-bar" do
   desc "Menu bar app to check proxy IP purity and AI Agent readiness"
   homepage "https://github.com/showchi/ip-purity-check"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "IPPurityBar.app"
 
