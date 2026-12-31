@@ -1,6 +1,6 @@
 cask "ip-purity-bar" do
-  version "0.3.1"
-  sha256 "5e3a8438289467dc96bc4b94995d9c05c387743a3384c53f56c0b957b817b209"
+  version "0.3.2"
+  sha256 "6c5e57e53a444a02473ea8c0419d7ad01534cfd243dd83ce60240b8efe4ca03d"
 
   url "https://github.com/showchi/ip-purity-check/releases/download/v#{version}/IPPurityBar-#{version}.dmg"
   name "IP Purity Bar"
